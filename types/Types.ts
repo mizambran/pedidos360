@@ -2,9 +2,13 @@
 // permitir al admin agregar mas propiedades
 type Articulo = {
     cod_articulo:number,
+    //cod_fabricante: string,
+    //cod_barra:number, // int64 (bignit) --> para la base de datos
     descripcion:string,
     precio_compra:number,
     precio_venta:number,
+    //iva:
+    //margen: --> evaluar si es necesario
     stock:number
 }
 
